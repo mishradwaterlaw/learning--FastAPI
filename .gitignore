@@ -1,0 +1,14 @@
+# Virtual Environments
+.venv/
+venv/
+myenv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
